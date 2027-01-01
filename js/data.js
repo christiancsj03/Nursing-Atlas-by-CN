@@ -122,6 +122,6 @@ foundationals/nursing-skills-and-procedures | Nursing Skills and Procedures
 // TOS example:  tos | my-tos.html | Table of Specifications
 const FILES=`
 tos | pnle-table-of-specifications.html | PNLE Table of Specifications
-foundationals/anatomy-and-physiology | AnaPhy 01 Anatomical Terminology (NursesLab).html | AnaPhy 01 Anatomical Terminology (NursesLab)
-foundationals/anatomy-and-physiology | AnaPhy 02 Cells and Tissues (NursesLab).html | AnaPhy 02 Cells and Tissues (NursesLab)
+foundationals/anatomy-and-physiology | AnaPhy 01 Anatomical Terminology (NursesLab).html | [NursesLab] AnaPhy 01 Anatomical Terminology
+foundationals/anatomy-and-physiology | AnaPhy 02 Cells and Tissues (NursesLab).html | [NursesLab] AnaPhy 02 Cells and Tissues
 `;
