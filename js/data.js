@@ -123,5 +123,5 @@ foundationals/nursing-skills-and-procedures | Nursing Skills and Procedures
 const FILES=`
 tos | pnle-table-of-specifications.html | PNLE Table of Specifications
 foundationals/anatomy-and-physiology | [NursesLab] AnaPhy 01 Anatomical Terminology.html | [NursesLab] AnaPhy 01 Anatomical Terminology
-foundationals/anatomy-and-physiology |[NursesLab] AnaPhy 02 Cells and Tissues.html | [NursesLab] AnaPhy 02 Cells and Tissues
+foundationals/anatomy-and-physiology | [NursesLab] AnaPhy 02 Cells and Tissues.html | [NursesLab] AnaPhy 02 Cells and Tissues
 `;
